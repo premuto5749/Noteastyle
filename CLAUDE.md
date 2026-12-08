@@ -632,16 +632,16 @@ npx supabase db reset                   # DB 초기화
 ### 작업 순서 (Worktree 방식 -- 반드시 준수)
 
 ```
-1. main 최신화           cd C:/Dev/Noteastyle && git pull
+1. main 최신화           cd C:/Users/cid41/Dev/Noteastyle && git pull
 2. worktree 생성         git worktree add ../Noteastyle-<브랜치명> -b feat/기능명
-3. env 심링크            ln -s C:/Dev/Noteastyle/frontend/.env.local ../Noteastyle-<브랜치명>/frontend/.env.local
+3. env 심링크            ln -s C:/Users/cid41/Dev/Noteastyle/frontend/.env.local ../Noteastyle-<브랜치명>/frontend/.env.local
 4. 의존성 설치           cd ../Noteastyle-<브랜치명>/frontend && npm install
 5. worktree에서 작업     (파일 수정)
 6. 커밋                  git add <파일들> && git commit -m "..."
 7. 푸시                  git push -u origin feat/기능명
 8. PR 생성               gh pr create ...
 9. 머지                  gh pr merge ... --squash --delete-branch
-10. worktree 정리        cd C:/Dev/Noteastyle && git worktree remove ../Noteastyle-<브랜치명>
+10. worktree 정리        cd C:/Users/cid41/Dev/Noteastyle && git worktree remove ../Noteastyle-<브랜치명>
 ```
 
 ### 절대 규칙
